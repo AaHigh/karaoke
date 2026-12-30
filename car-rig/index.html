@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Rig Field Notes | High Tower District</title>
+<meta name="description" content="Aaron Hightower's build log for a mobile vocal recording and phone-call audio rig in his Honda Civic, with gear notes, wiring, mic placement, and iPhone command-line audio fixes.">
+<meta name="author" content="Aaron Hightower">
+<meta name="theme-color" content="#102235">
+<link rel="canonical" href="https://karaoke.ahightower.com/car-rig/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="High Tower District">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Car Rig Field Notes | High Tower District">
+<meta property="og:description" content="Aaron Hightower's build log for a mobile vocal recording and phone-call audio rig in his Honda Civic, with gear notes, wiring, mic placement, and iPhone command-line audio fixes.">
+<meta property="og:url" content="https://karaoke.ahightower.com/car-rig/">
+<meta property="og:image" content="https://karaoke.ahightower.com/car-rig/images/og.jpg">
+<meta property="og:image:secure_url" content="https://karaoke.ahightower.com/car-rig/images/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CAR RIG FIELD NOTES, High Tower District build log by Aaron Hightower, beside an illustration of a car interior with a phone, microphones, and headphones at dusk.">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:author" content="Aaron Hightower">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://karaoke.ahightower.com/car-rig/">
+<meta name="twitter:title" content="Car Rig Field Notes | High Tower District">
+<meta name="twitter:description" content="Aaron Hightower's build log for a mobile vocal recording and phone-call audio rig in his Honda Civic, with gear notes, wiring, mic placement, and iPhone command-line audio fixes.">
+<meta name="twitter:image" content="https://karaoke.ahightower.com/car-rig/images/og.jpg">
+<meta name="twitter:image:alt" content="CAR RIG FIELD NOTES, High Tower District build log by Aaron Hightower, beside an illustration of a car interior with a phone, microphones, and headphones at dusk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+<nav aria-label="Main navigation">
+ <div class="wrap navinner">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">HT</span>High Tower District</a>
+  <div class="navlinks desktop">
+   <a href="#wiring">Wiring</a><a href="#gear">Gear</a><a href="#toolkit">Commands</a><a href="#ideas">Ideas</a>
+  </div>
+  <details class="mobilemenu"><summary>Contents</summary><ol><li><a href="#goal"><span>01</span>The goal</a></li>
+<li><a href="#wiring"><span>02</span>Audio wiring</a></li>
+<li><a href="#recording"><span>03</span>Mic placement</a></li>
+<li><a href="#mounts"><span>04</span>Car mounts</a></li>
+<li><a href="#gear"><span>05</span>Gear inventory</a></li>
+<li><a href="#latency"><span>06</span>Latency</a></li>
+<li><a href="#toolkit"><span>07</span>iSH command line</a></li>
+<li><a href="#ideas"><span>08</span>Ideas and next steps</a></li>
+<li><a href="#sources"><span>09</span>Sources</a></li></ol></details>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap herogrid">
+  <div>
+   <div class="eyebrow">Build log / Mobile audio</div>
+   <h1>Car Rig <em>Field Notes</em></h1>
+   <p class="lede">My notes on building a mobile vocal recording and phone-call audio rig in my Honda Civic, from the microphones and magnetic mounts to editing audio on the iPhone itself.</p>
+   <div class="meta"><span><time datetime="2026-12-29">December 29, 2026</time></span><span>Aaron Hightower</span><span>Fresno, CA</span></div>
+  </div>
+  <figure>
+   <img src="images/og.jpg" width="1200" height="630" alt="CAR RIG FIELD NOTES, High Tower District build log by Aaron Hightower, beside an illustration of a car interior with a phone, microphones, and headphones at dusk.">
+   <figcaption>FIG. 00 / Illustrated cover. Not a photograph of the actual installation.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<div class="wrap facts" aria-label="Build at a glance">
+ <div class="fact"><span class="k">Location</span><strong>Honda Civic</strong></div>
+ <div class="fact"><span class="k">Reference sound</span><strong>Boss VE-20, preset 07</strong></div>
+ <div class="fact"><span class="k">Two-mic spacing</span><strong>6 to 8 inches</strong></div>
+ <div class="fact"><span class="k">Post-production</span><strong>iSH + Adobe Premiere</strong></div>
+</div>
+
+<div class="wrap layout">
+ <aside class="toc" aria-label="Table of contents">
+  <div class="label">In this notebook</div>
+  <ol><li><a href="#goal"><span>01</span>The goal</a></li>
+<li><a href="#wiring"><span>02</span>Audio wiring</a></li>
+<li><a href="#recording"><span>03</span>Mic placement</a></li>
+<li><a href="#mounts"><span>04</span>Car mounts</a></li>
+<li><a href="#gear"><span>05</span>Gear inventory</a></li>
+<li><a href="#latency"><span>06</span>Latency</a></li>
+<li><a href="#toolkit"><span>07</span>iSH command line</a></li>
+<li><a href="#ideas"><span>08</span>Ideas and next steps</a></li>
+<li><a href="#sources"><span>09</span>Sources</a></li></ol>
+  <div class="legend">
+   <div><span class="badge idea">Plan / Idea</span></div>
+   <p>Labels mark work that is still proposed. Command-line echo settings are approximations of the pedal.</p>
+  </div>
+ </aside>
+ <main>
+ <section id="goal">
+ <div class="sechead"><span class="num">01</span><h2>The goal</h2><span class="badge idea">Plan</span></div>
+ <p>I want one mobile rig in my Honda Civic for recording vocals and handling phone-call audio. The starting point for the vocal sound is my Boss VE-20 vocal pedal, preset 07, named <strong>ECHO</strong>, in the Standard category. The plan is to replace that preset with a low-power iOS app.</p>
+ <p>According to the Boss manual, the preset is built from three effects. Boss does not publish the exact factory values.</p>
+ <div class="grid3">
+  <div class="card"><h3>Delay</h3><p class="small">Time (1 to 4000 ms), Feedback, and DelayLevel.</p></div>
+  <div class="card"><h3>Reverb</h3><p class="small">The REVERB section of the ECHO preset.</p></div>
+  <div class="card"><h3>Dynamics</h3><p class="small">The DYNAMICS section of the ECHO preset.</p></div>
+ </div>
+ <div class="note"><p><strong>Built on a budget.</strong> I'm a Fresno karaoke host with a background at Texas A&amp;M in Software Engineering, with a minor in Electrical Engineering. My income as a food-stamp vendor is about $225 a week, so I'm working toward a high-tech setup while keeping a close eye on what I spend.</p></div>
+ </section>
+
+ <section id="wiring">
+ <div class="sechead"><span class="num">02</span><h2>Audio wiring</h2></div>
+ <p>The USB-C hub layout separates recording input from headphone output, so both can connect at the same time. The DJI Mic Mini 2 stereo input goes into one hub port, and a headphone dongle goes into another.</p>
+ <figure style="margin:0">
+ <div class="diagram">
+  <div class="label">FIG. 01 / USB-C hub duplex layout</div>
+  <div class="signal">
+   <div class="node"><strong>DJI Mic Mini 2</strong><span>Stereo input<br>Hub port</span></div>
+   <div class="arrow" aria-hidden="true">&rarr;</div>
+   <div class="node hub"><strong>USB-C hub</strong><span>Connected to iPhone</span></div>
+   <div class="arrow" aria-hidden="true">&rarr;</div>
+   <div class="node"><strong>Headphone dongle</strong><span>Audio output<br>Separate hub port</span></div>
+  </div>
+  <p class="diagramcap">One port receives the microphones. A separate port sends audio to the headphones.</p>
+ </div>
+ </figure>
+ <div class="note"><p><strong>Belkin Rockstar exception.</strong> The Belkin Rockstar adapter only works when plugged directly into the phone's port. It cannot pass through a hub.</p></div>
+ <div class="sub">
+ <h3>Hardware monitoring with the SmartRig II <span class="badge idea">Arriving soon</span></h3>
+ <p>The Saramonic SmartRig II takes XLR or 1/4-inch input through its combo input and sends audio out over TRRS. It runs on a 9V battery or phantom power. Headphones plugged into its own headphone jack give zero-latency monitoring. This is a separate hardware monitoring option from the USB-C hub layout.</p>
+ </div>
+ </section>
+
+ <section id="recording">
+ <div class="sechead"><span class="num">03</span><h2>Mic placement and vocal isolation</h2></div>
+ <p>For stereo vocal isolation, I use two microphones and measure the placement by hand, using a "hang-ten" hand span as a ruler.</p>
+ <div class="grid2 mb">
+  <div class="card"><div class="measure">6-8 in</div><h3>Between the microphones</h3><p class="small muted">Space the two mics 6 to 8 inches apart.</p></div>
+  <div class="card"><div class="measure">8+ in</div><h3>From the mouth</h3><p class="small muted">Keep the mics at least 8 inches away from the mouth.</p></div>
+ </div>
+ <p>After recording, the stereo pair goes into Premiere for mid-side extraction.</p>
+ <div class="card"><span class="badge idea">Idea</span><h3>Subtracting the karaoke backing track</h3><p>Playing the karaoke backing track on the same phone could provide a reference for spectral subtraction, removing that track from the vocal recording. This has not been built or tested here.</p></div>
+ </section>
+
+ <section id="mounts">
+ <div class="sechead"><span class="num">04</span><h2>Car mounts</h2></div>
+ <p>I'm mounting DJI Mic Mini 2 units and phones with Clutchit magnetic mounts and metal plates. Extra metal plates from Amazon cost under $1 each.</p>
+ <div class="grid2">
+  <div class="card"><div class="eyebrow" style="color:var(--orange);margin-bottom:10px">Mount A</div><h3>Sun visor</h3><p class="small">On the visor, above the airbag warning sticker.</p></div>
+  <div class="card"><div class="eyebrow" style="color:var(--orange);margin-bottom:10px">Mount B</div><h3>Overhead lights</h3><p class="small">Between the two push-button dome lights.</p></div>
+ </div>
+ <p class="mt muted small">The 3-pack of CLUTCHIT dual magnetic mounts came from an Amazon order delivered December 16, 2025.</p>
+ </section>
+
+ <section id="gear">
+ <div class="sechead"><span class="num">05</span><h2>Gear inventory</h2></div>
+ <div class="tablewrap">
+ <table class="gear">
+ <thead><tr><th scope="col">Item</th><th scope="col">Details</th><th scope="col">Notes</th></tr></thead>
+ <tbody>
+ <tr><td>Phoenix Pro x2</td><td>Two units</td><td>In the gear inventory</td></tr>
+ <tr><td>DJI Mic Mini 2 x2</td><td>Two units</td><td>Stereo input for the hub setup</td></tr>
+ <tr><td>Saramonic SmartRig II</td><td>Open-box on eBay, $37.91</td><td><span class="badge idea">On order</span><br>Expected January 2 to 7, 2027</td></tr>
+ <tr><td>Movo TCB2</td><td>XLR-female to TRRS cable</td><td>Delivered December 17, 2026</td></tr>
+ <tr><td>TRS-to-TRRS adapters</td><td>Audio adapters</td><td>In the gear inventory</td></tr>
+ <tr><td>Beyerdynamic Custom 1 Pro</td><td>Headphones</td><td>In the gear inventory</td></tr>
+ <tr><td>Headphone accessories</td><td>Splitters and earpads</td><td>In the gear inventory</td></tr>
+ <tr><td>CLUTCHIT dual magnetic mounts</td><td>3-pack</td><td>Amazon, delivered December 16, 2025</td></tr>
+ <tr><td>Extra metal plates</td><td>Under $1 each</td><td>Bought on Amazon</td></tr>
+ </tbody>
+ </table>
+ </div>
+
+ <div class="sub">
+ <h3>Line-to-mic options compared</h3>
+ <p class="small muted">These were price comparisons, not a record of a purchase.</p>
+ <div class="grid2">
+  <div class="card"><span class="badge idea">Compared</span><h3>Pyle</h3><div class="price">$17</div></div>
+  <div class="card"><span class="badge idea">Compared</span><h3>Mackie</h3><div class="price">$89</div></div>
+ </div>
+ </div>
+ <div class="note"><p><strong>Lesson learned.</strong> I gave the Criello magnetic USB-C to 3.5mm adapter a 1-star review because of latency.</p></div>
+ </section>
+
+ <section id="latency">
+ <div class="sechead"><span class="num">06</span><h2>Latency and monitoring</h2></div>
+ <p>On iOS, Core Audio is the low-latency path, and it is the path planned for the app. Smule's latency has been a source of frustration, which makes monitoring delay an important part of this build.</p>
+ <div class="grid2">
+  <div class="card"><span class="badge idea">Planned software path</span><h3>Core Audio</h3><p>Use Core Audio for the low-power iOS app that would take the place of the VE-20 echo preset.</p></div>
+  <div class="card"><span class="badge">Hardware monitoring</span><h3>SmartRig II headphones</h3><p>Zero-latency monitoring comes from the SmartRig II's own headphone jack, not from monitoring through the phone.</p></div>
+ </div>
+ </section>
+
+ <section id="toolkit">
+ <div class="sechead"><span class="num">07</span><h2>iSH command-line toolkit</h2></div>
+ <p>The free Adobe Premiere app on iPhone has volume controls, audio keyframes, and Enhance Speech, but no pan or channel controls. When a recording has audio only on the right channel, I can fix the file on the command line first and then import it. On desktop Premiere, the alternatives are <strong>Modify &gt; Audio Channels</strong> or the <strong>Fill Right</strong> effect.</p>
+ <p>iSH runs Alpine Linux on the iPhone by emulating x86, so it is slow. The commands below favor less processing. Replace the example filenames with your own.</p>
+
+ <div class="sub"><h3>1. Install the tools</h3>
+ <div class="codeblock">
+<div class="codehead"><span>Install ffmpeg and sox</span><button type="button" class="copy" data-target="cmd-1" aria-label="Copy command: Install ffmpeg and sox">Copy</button></div>
+<pre><code id="cmd-1">apk update &amp;&amp; apk add ffmpeg sox</code></pre>
+</div>
+ <p class="small muted">In tcsh, run <code>rehash</code> after installing so the shell finds newly installed commands.</p>
+ <div class="codeblock">
+<div class="codehead"><span>Refresh commands in tcsh</span><button type="button" class="copy" data-target="cmd-2" aria-label="Copy command: Refresh commands in tcsh">Copy</button></div>
+<pre><code id="cmd-2">rehash</code></pre>
+</div>
+ <div class="note"><p>The standalone <code>lame</code> package crashes with "illegal instruction" under iSH. Remove it if installed and use ffmpeg's built-in <code>libmp3lame</code> encoder instead.</p></div>
+ <div class="codeblock">
+<div class="codehead"><span>Remove standalone lame, if installed</span><button type="button" class="copy" data-target="cmd-3" aria-label="Copy command: Remove standalone lame, if installed">Copy</button></div>
+<pre><code id="cmd-3">apk del lame</code></pre>
+</div>
+ </div>
+
+ <div class="sub"><h3>2. Open a folder from Files</h3>
+ <p>Run this command and choose the folder when the Files picker opens.</p>
+ <div class="codeblock">
+<div class="codehead"><span>Mount a folder from Files</span><button type="button" class="copy" data-target="cmd-4" aria-label="Copy command: Mount a folder from Files">Copy</button></div>
+<pre><code id="cmd-4">mkdir -p ~/vids &amp;&amp; mount -t ios . ~/vids &amp;&amp; cd ~/vids</code></pre>
+</div>
+ </div>
+
+ <div class="sub"><h3>3. Copy the right channel to both sides</h3>
+ <p><code>c1</code> is the right channel. This extracts it as mono audio, which plays on both sides, and raises the volume by 8 dB.</p>
+ <div class="codeblock">
+<div class="codehead"><span>Right channel to mono MP3</span><button type="button" class="copy" data-target="cmd-5" aria-label="Copy command: Right channel to mono MP3">Copy</button></div>
+<pre><code id="cmd-5">ffmpeg -i cybercab.MP4 -vn -af &quot;pan=mono|c0=c1,volume=8dB&quot; -c:a libmp3lame -b:a 128k -compression_level 9 cybercab.mp3</code></pre>
+</div>
+ <p>Dropping the MP3 codec flags and writing a WAV file is the fastest option.</p>
+ <div class="codeblock">
+<div class="codehead"><span>Fastest option: right channel to mono WAV</span><button type="button" class="copy" data-target="cmd-6" aria-label="Copy command: Fastest option: right channel to mono WAV">Copy</button></div>
+<pre><code id="cmd-6">ffmpeg -i cybercab.MP4 -vn -af &quot;pan=mono|c0=c1,volume=8dB&quot; cybercab.wav</code></pre>
+</div>
+ </div>
+
+ <div class="sub"><h3>4. Keep the video and fix only the audio</h3>
+ <p><code>-c:v copy</code> copies the video without re-encoding it. The right channel is duplicated into both stereo channels.</p>
+ <div class="codeblock">
+<div class="codehead"><span>Copy video, fix audio</span><button type="button" class="copy" data-target="cmd-7" aria-label="Copy command: Copy video, fix audio">Copy</button></div>
+<pre><code id="cmd-7">ffmpeg -i cybercab.MP4 -map 0:v -map 0:a -c:v copy -af &quot;pan=stereo|c0=c1|c1=c1,volume=8dB&quot; -c:a aac -b:a 160k cybercab-fixed.mp4</code></pre>
+</div>
+ <div class="note"><p><strong>Speed note.</strong> The <code>loudnorm</code> filter was too slow under iSH because it upsamples audio to 192 kHz internally. These commands use a fixed <code>volume=8dB</code> boost instead. If the result clips, lower the boost.</p></div>
+ </div>
+
+ <div class="sub"><h3>5. Approximate the VE-20 echo</h3>
+ <p>These are starting points for recreating the ECHO preset after recording. They are not exact copies of the pedal's settings.</p>
+ <div class="codeblock">
+<div class="codehead"><span>ffmpeg: approximate the ECHO preset</span><button type="button" class="copy" data-target="cmd-8" aria-label="Copy command: ffmpeg: approximate the ECHO preset">Copy</button></div>
+<pre><code id="cmd-8">ffmpeg -i in.wav -af &quot;acompressor=threshold=-18dB:ratio=3:attack=10:release=150,aecho=0.8:0.85:350|700|1050:0.45|0.25|0.12,aecho=0.8:0.7:40|67|93:0.25|0.18|0.12&quot; out.wav</code></pre>
+</div>
+ <p class="small">The ffmpeg chain compresses the audio, adds three fading echo repeats at 350, 700, and 1050 ms, then adds shorter reflections.</p>
+ <div class="codeblock">
+<div class="codehead"><span>sox: approximate the ECHO preset</span><button type="button" class="copy" data-target="cmd-9" aria-label="Copy command: sox: approximate the ECHO preset">Copy</button></div>
+<pre><code id="cmd-9">sox in.wav out.wav compand 0.01,0.2 -60,-60,-30,-15,0,-8 echos 0.8 0.85 350 0.45 700 0.25 1050 0.12 reverb 35</code></pre>
+</div>
+ <p class="small">The sox version combines compression, chained echoes, and reverb.</p>
+ <h3 class="mt">Match the echo to the beat</h3>
+ <div class="formula">ms = 60000 / BPM</div>
+ <p class="small muted mt">This gives the length of one beat in milliseconds.</p>
+ </div>
+ </section>
+
+ <section id="ideas">
+ <div class="sechead"><span class="num">08</span><h2>Ideas and next steps</h2></div>
+ <div class="grid2">
+  <div class="card"><span class="badge idea">Plan</span><h3>Low-power iOS echo app</h3><p>Build an iOS app using Core Audio to replace the Boss VE-20's preset 07, while keeping power use low.</p></div>
+  <div class="card"><span class="badge idea">Idea</span><h3>Backing-track removal</h3><p>Try spectral subtraction using karaoke playback from the same phone as the reference.</p></div>
+ </div>
+ <div class="card mt"><span class="badge idea">Product idea</span><h3>A Hightower single-ear in-ear monitor</h3><p>Another idea is to develop a single-ear in-ear monitor as a Hightower brand product. It is a concept at this stage.</p></div>
+ <div class="card mt"><span class="badge idea">Pending arrival</span><h3>Try the SmartRig II</h3><p>Once the SmartRig II arrives, expected January 2 to 7, 2027, its direct headphone monitoring can be checked against the rest of the rig.</p></div>
+ </section>
+
+ <section id="sources">
+ <div class="sechead"><span class="num">09</span><h2>Sources</h2></div>
+ <ol class="sources">
+ <li><div><a href="https://media.sweetwater.com/store/media/boss_ve20.pdf">Boss VE-20 manual (PDF)</a><span>Preset 07, ECHO, and its delay, reverb, and dynamics controls.</span></div></li>
+ <li><div><a href="https://www.saramonic.com/product/audio-mixer-smartrig-ii">Saramonic SmartRig II</a><span>Manufacturer product page for connections, monitoring, and power.</span></div></li>
+ <li><div><a href="https://helpx.adobe.com/premiere/mobile/audio-editing/increase-reduce-or-mute-volume.html">Adobe Premiere mobile: increase, reduce, or mute volume</a><span>Adobe's help documentation for audio in the mobile app.</span></div></li>
+ <li><div><strong>Personal build notes, December 29, 2026</strong><span>Gear purchases, mounting locations, recording technique, and experience with iSH and the adapters.</span></div></li>
+ </ol>
+ </section>
+
+ <div class="closing">
+ <h2 style="font-size:1.8rem;margin-bottom:12px">Still on the workbench</h2>
+ <p style="margin:0">The microphones, mounts, and command-line fixes give me a way to record and prepare vocals from the car now. The iOS echo app, backing-track removal, and single-ear monitor remain future work, and the SmartRig II is still on its way.</p>
+ </div>
+ </main>
+</div>
+
+<footer>
+ <div class="wrap foot">
+  <p>High Tower District / Aaron Hightower / December 2026</p>
+  <div class="footlinks"><a href="https://ahightower.com">ahightower.com</a><a href="https://karaoke.ahightower.com/kj-services/">KJ services</a></div>
+ </div>
+</footer>
+<div id="status" class="sr" role="status" aria-live="polite"></div>
+<script>
+(function () {
+ function fallbackCopy(text, el) {
+   var area = document.createElement("textarea");
+   area.value = text;
+   area.setAttribute("readonly", "");
+   area.style.position = "fixed";
+   area.style.top = "0";
+   area.style.left = "0";
+   area.style.opacity = "0";
+   area.style.fontSize = "16px";
+   document.body.appendChild(area);
+   area.focus();
+   area.select();
+   area.setSelectionRange(0, area.value.length);
+   var ok = false;
+   try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+   document.body.removeChild(area);
+   return ok;
+ }
+ document.querySelectorAll(".copy").forEach(function (button) {
+   var timer;
+   function done(ok, el) {
+     clearTimeout(timer);
+     button.textContent = ok ? "Copied" : "Select text";
+     button.classList.toggle("success", ok);
+     document.getElementById("status").textContent = ok ? "Command copied to clipboard." : "Copy failed. The command is selected for manual copying.";
+     if (!ok) {
+       var range = document.createRange();
+       range.selectNodeContents(el);
+       var selection = window.getSelection();
+       selection.removeAllRanges();
+       selection.addRange(range);
+     } else {
+       button.focus({preventScroll:true});
+     }
+     timer = setTimeout(function () {
+       button.textContent = "Copy";
+       button.classList.remove("success");
+     }, 2000);
+   }
+   button.addEventListener("click", function () {
+     var el = document.getElementById(button.getAttribute("data-target"));
+     var text = el.textContent;
+     if (navigator.clipboard && window.isSecureContext) {
+       navigator.clipboard.writeText(text).then(function () { done(true, el); }, function () { done(fallbackCopy(text, el), el); });
+     } else {
+       done(fallbackCopy(text, el), el);
+     }
+   });
+ });
+ var menu = document.querySelector(".mobilemenu");
+ menu.querySelectorAll("a").forEach(function (a) {
+   a.addEventListener("click", function () { menu.removeAttribute("open"); });
+ });
+ if ("IntersectionObserver" in window) {
+   var observer = new IntersectionObserver(function (entries) {
+     entries.forEach(function (entry) {
+       if (entry.isIntersecting) {
+         document.querySelectorAll(".toc a").forEach(function (a) {
+           a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id);
+         });
+       }
+     });
+   }, {rootMargin:"-15% 0px -70% 0px"});
+   document.querySelectorAll("main section").forEach(function (s) { observer.observe(s); });
+ }
+})();
+</script>
+<style>
+:root { --paper:#f4f0e6; --card:#fffdf7; --ink:#172638; --muted:#4b5966; --line:#d8d1c1; --navy:#102235; --blue:#1e3a8a; --orange:#b85c16; --amber:#f1b66e; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:92px; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter,system-ui,-apple-system,sans-serif; font-size:16px; line-height:1.7; }
+h1,h2,h3,p,figure { margin-top:0; }
+h1,h2 { font-family:"Playfair Display",Georgia,serif; line-height:1.1; letter-spacing:-.02em; }
+h3 { font-size:1.08rem; line-height:1.35; font-weight:700; margin-bottom:.5rem; }
+p { margin-bottom:1rem; }
+a { color:var(--blue); text-underline-offset:3px; }
+a:focus-visible,button:focus-visible { outline:3px solid #e99b35; outline-offset:3px; }
+code,pre,.mono { font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace; }
+.wrap { width:100%; max-width:1180px; margin:0 auto; padding:0 24px; }
+nav { position:sticky; top:0; z-index:50; background:rgba(16,34,53,.97); border-bottom:1px solid #304359; color:#fff; backdrop-filter:blur(10px); }
+.navinner { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:66px; }
+.brand { display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; font-weight:700; white-space:nowrap; }
+.mark { display:inline-grid; place-items:center; width:32px; height:32px; border:1px solid var(--amber); color:var(--amber); font:600 12px "IBM Plex Mono",monospace; }
+.navlinks { display:flex; gap:22px; }
+.navlinks a,.navlinks summary { color:#e8e5db; text-decoration:none; font:500 12px "IBM Plex Mono",monospace; }
+.navlinks a:hover { color:var(--amber); }
+.mobilemenu { display:none; }
+.hero { background-color:var(--navy); color:#f5f0e5; background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:32px 32px; padding:56px 0 44px; }
+.herogrid { display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center; }
+.eyebrow { font:500 12px/1.5 "IBM Plex Mono",monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--amber); margin-bottom:22px; }
+h1 { font-size:clamp(3.2rem,7vw,5.8rem); font-weight:800; margin-bottom:22px; line-height:.98; }
+h1 em { display:block; color:var(--amber); font-style:normal; }
+.lede { font-size:1.15rem; color:#d6dee5; max-width:540px; }
+.meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+.meta span { border:1px solid #46596b; padding:5px 10px; font:12px "IBM Plex Mono",monospace; color:#e5e7e8; }
+.hero figure { margin:0; padding:10px 10px 0; background:#f4f0e6; box-shadow:14px 14px 0 #0a1725; transform:rotate(1deg); }
+.hero img,.figure img { display:block; width:100%; height:auto; }
+figcaption { font:11px/1.5 "IBM Plex Mono",monospace; color:#4b5966; padding:9px 2px; }
+.facts { display:grid; grid-template-columns:repeat(4,1fr); border-bottom:1px solid var(--line); background:var(--card); }
+.fact { padding:22px 24px; border-right:1px solid var(--line); }
+.fact:last-child { border-right:0; }
+.fact .k { display:block; font:500 11px/1.4 "IBM Plex Mono",monospace; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.fact strong { display:block; font-size:1.05rem; line-height:1.4; margin-top:5px; }
+.layout { display:grid; grid-template-columns:210px minmax(0,1fr); gap:44px; padding-top:48px; padding-bottom:48px; }
+.toc { position:sticky; top:90px; align-self:start; }
+.toc .label { font:600 11px "IBM Plex Mono",monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; }
+.toc ol { list-style:none; margin:0; padding:0; border-left:1px solid var(--line); }
+.toc a { display:flex; gap:10px; padding:8px 0 8px 14px; color:var(--muted); text-decoration:none; font-size:13px; line-height:1.4; }
+.toc a span { font:11px/1.6 "IBM Plex Mono",monospace; color:var(--orange); }
+.toc a:hover,.toc a.active { color:var(--blue); font-weight:600; }
+.legend { margin-top:26px; padding-top:18px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+.legend div { margin-bottom:10px; }
+main { min-width:0; }
+section { margin-bottom:64px; scroll-margin-top:90px; }
+.sechead { display:flex; align-items:center; flex-wrap:wrap; gap:12px; padding-bottom:14px; border-bottom:1px solid #bfb7a5; margin-bottom:24px; }
+.num { font:600 14px "IBM Plex Mono",monospace; color:var(--orange); }
+h2 { font-size:clamp(1.85rem,4vw,2.6rem); color:var(--navy); margin:0; }
+.badge { display:inline-block; font:600 10px/1.4 "IBM Plex Mono",monospace; letter-spacing:.05em; text-transform:uppercase; padding:4px 8px; border-radius:2px; border:1px solid #b8c7d8; background:#e8eef5; color:#1e3a8a; white-space:nowrap; vertical-align:middle; }
+.badge.idea { background:#fff0d7; border-color:#e4c28e; color:#85430c; }
+.badge.warn { background:#f9e7df; border-color:#e2b8a8; color:#923b25; }
+.badge.done { background:#e5efe5; border-color:#b5cfb8; color:#285b36; }
+.grid2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.card { background:var(--card); border:1px solid var(--line); padding:22px; border-radius:3px; min-width:0; }
+.card p:last-child { margin-bottom:0; }
+.card .badge { margin-bottom:12px; }
+.small { font-size:.92rem; line-height:1.6; }
+.muted { color:var(--muted); }
+.mt { margin-top:16px; }
+.mb { margin-bottom:20px; }
+.note { border-left:3px solid var(--orange); background:#ece5d5; padding:16px 20px; margin:20px 0 0; }
+.note strong { font-weight:700; }
+.note p:last-child { margin:0; }
+ul,ol { padding-left:1.25rem; }
+li { margin-bottom:.45rem; }
+p code,td code,li code { background:#ebe5d8; padding:1px 5px; border-radius:3px; font-size:.85em; overflow-wrap:anywhere; }
+.diagram { background:#173451; color:#f5f0e5; padding:26px; background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px); background-size:20px 20px; border-radius:3px; }
+.diagram .label { font:500 11px "IBM Plex Mono",monospace; letter-spacing:.1em; color:var(--amber); text-transform:uppercase; margin-bottom:24px; }
+.signal { display:grid; grid-template-columns:1fr 34px 1.1fr 34px 1fr; align-items:center; text-align:center; }
+.node { border:1px solid #7890a5; background:#10283e; padding:16px 10px; min-width:0; }
+.node strong { display:block; line-height:1.3; font-size:15px; }
+.node span { display:block; font:11px/1.5 "IBM Plex Mono",monospace; color:#c4d2de; margin-top:6px; }
+.node.hub { border-color:var(--amber); padding-top:30px; padding-bottom:30px; }
+.arrow { color:var(--amber); font:24px "IBM Plex Mono",monospace; text-align:center; }
+.diagramcap { border-top:1px solid #526b80; margin:24px 0 0; padding-top:14px; font:12px/1.6 "IBM Plex Mono",monospace; color:#d4dee6; }
+.measure { font:600 clamp(1.6rem,4vw,2.2rem)/1.2 "IBM Plex Mono",monospace; color:var(--blue); margin-bottom:8px; }
+.tablewrap { overflow-x:auto; border:1px solid var(--line); background:var(--card); }
+table { width:100%; border-collapse:collapse; text-align:left; font-size:14px; line-height:1.55; }
+th { background:#e9e3d5; font:600 11px/1.4 "IBM Plex Mono",monospace; text-transform:uppercase; letter-spacing:.05em; padding:12px 14px; color:#354454; }
+td { padding:13px 14px; border-top:1px solid var(--line); vertical-align:top; }
+td:first-child { font-weight:600; }
+.gear td:nth-child(3) { width:34%; }
+.price { font-family:"IBM Plex Mono",monospace; font-size:1.6rem; color:var(--blue); line-height:1.3; }
+.sub { margin-top:34px; }
+.sub > p { margin-bottom:14px; }
+.codeblock { background:#101d2b; border:1px solid #2b3e51; border-radius:4px; overflow:hidden; margin:14px 0; min-width:0; }
+.codehead { display:flex; align-items:center; justify-content:space-between; gap:12px; background:#1b2d40; padding:6px 8px 6px 16px; color:#cbd5df; font:500 11px/1.4 "IBM Plex Mono",monospace; }
+.copy { flex:none; min-height:38px; min-width:76px; padding:6px 12px; border:1px solid #61748a; border-radius:3px; background:#243b52; color:#fff; font:600 12px "IBM Plex Mono",monospace; cursor:pointer; }
+.copy:hover { background:#31506e; }
+.copy.success { background:#d9efd8; color:#173d24; border-color:#d9efd8; }
+pre { margin:0; padding:18px 16px; white-space:pre-wrap; overflow-wrap:anywhere; word-break:normal; color:#f3ead8; font-size:13px; line-height:1.8; tab-size:2; }
+pre code { font:inherit; }
+.formula { background:var(--card); border:1px dashed #a99e86; padding:16px 20px; font:600 18px "IBM Plex Mono",monospace; color:var(--blue); }
+.sources { padding:0; list-style:none; counter-reset:src; }
+.sources li { counter-increment:src; display:grid; grid-template-columns:36px 1fr; gap:8px; padding:16px 0; border-bottom:1px solid var(--line); margin:0; overflow-wrap:anywhere; }
+.sources li:before { content:"[" counter(src) "]"; font:13px/1.8 "IBM Plex Mono",monospace; color:var(--orange); }
+.sources a { font-weight:600; }
+.sources span { display:block; font-size:12px; color:var(--muted); }
+.closing { background:#e8e0cf; border:1px solid var(--line); padding:28px; margin-bottom:0; }
+footer { background:var(--navy); color:#cbd5df; padding:34px 0; }
+.foot { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+footer p { margin:0; font-size:13px; }
+footer a { color:#f5f0e5; font-size:14px; }
+.footlinks { display:flex; flex-wrap:wrap; gap:22px; }
+.sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+@media(max-width:960px) {
+ .layout { grid-template-columns:minmax(0,1fr); }
+ .toc { display:none; }
+ .herogrid { grid-template-columns:1fr; gap:32px; }
+ .hero figure { max-width:680px; width:100%; }
+}
+@media(max-width:720px) {
+ .wrap { padding:0 18px; }
+ .navinner { min-height:60px; }
+ .navlinks.desktop { display:none; }
+ .mobilemenu { display:block; position:relative; }
+ .mobilemenu summary { cursor:pointer; color:#fff; font:500 12px "IBM Plex Mono",monospace; padding:12px 0 12px 12px; list-style:none; }
+ .mobilemenu ol { position:absolute; right:0; top:48px; width:240px; margin:0; padding:8px 0; list-style:none; background:var(--navy); border:1px solid #46596b; }
+ .mobilemenu a { display:flex; gap:12px; padding:10px 18px; color:#fff; text-decoration:none; font-size:14px; }
+ .mobilemenu span { color:var(--amber); font:12px/1.8 "IBM Plex Mono",monospace; }
+ .hero { padding:36px 0 40px; }
+ h1 { font-size:3.5rem; }
+ .lede { font-size:1.05rem; }
+ .hero figure { transform:none; box-shadow:6px 6px 0 #0a1725; }
+ .facts { grid-template-columns:1fr 1fr; }
+ .fact { padding:16px 18px; border-bottom:1px solid var(--line); }
+ .fact:nth-child(2) { border-right:0; }
+ .fact:nth-child(n+3) { border-bottom:0; }
+ .layout { padding-top:36px; }
+ section { margin-bottom:48px; }
+ .grid2,.grid3 { grid-template-columns:1fr; }
+ .card { padding:18px; }
+ .diagram { padding:20px 16px; }
+ .signal { grid-template-columns:1fr; gap:0; }
+ .node.hub { padding:16px; }
+ .arrow { transform:rotate(90deg); line-height:34px; font-size:20px; }
+ .gear thead { display:none; }
+ .gear,.gear tbody,.gear tr,.gear td { display:block; width:100%; }
+ .gear tr { padding:12px 16px; border-bottom:1px solid var(--line); }
+ .gear tr:last-child { border-bottom:0; }
+ .gear td { border:0; padding:2px 0; }
+ .gear td:nth-child(3) { width:100%; color:var(--muted); }
+ .prewrap { }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print {
+ nav,.toc,.mobilemenu,.copy { display:none !important; }
+ body { background:#fff; }
+ .layout { display:block; padding:20px 0; }
+ .hero { padding:24px 0; }
+ section { break-inside:auto; margin-bottom:30px; }
+ .card,.codeblock,tr,.diagram { break-inside:avoid; }
+ .hero figure { box-shadow:none; transform:none; }
+ * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+ a { color:inherit; }
+}
+</style>
+<script>
+(function(){
+ var custom=document.querySelector("body > style");
+ new MutationObserver(function(){
+   if(custom && custom.parentNode && document.head.lastElementChild && custom.parentNode===document.head && document.head.lastElementChild!==custom) document.head.appendChild(custom);
+   if(custom && custom.parentNode===document.body) document.head.appendChild(custom);
+ }).observe(document.head,{childList:true});
+ document.head.appendChild(custom);
+})();
+</script></body>
+</html>
