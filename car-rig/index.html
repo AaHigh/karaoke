@@ -49,7 +49,8 @@
 <li><a href="#latency"><span>06</span>Latency</a></li>
 <li><a href="#toolkit"><span>07</span>iSH command line</a></li>
 <li><a href="#ideas"><span>08</span>Ideas and next steps</a></li>
-<li><a href="#sources"><span>09</span>Sources</a></li></ol></details>
+<li><a href="#converter"><span>09</span>Video to karaoke format</a></li>
+<li><a href="#sources"><span>10</span>Sources</a></li></ol></details>
  </div>
 </nav>
 
@@ -86,7 +87,8 @@
 <li><a href="#latency"><span>06</span>Latency</a></li>
 <li><a href="#toolkit"><span>07</span>iSH command line</a></li>
 <li><a href="#ideas"><span>08</span>Ideas and next steps</a></li>
-<li><a href="#sources"><span>09</span>Sources</a></li></ol>
+<li><a href="#converter"><span>09</span>Video to karaoke format</a></li>
+<li><a href="#sources"><span>10</span>Sources</a></li></ol>
   <div class="legend">
    <div><span class="badge idea">Plan / Idea</span></div>
    <p>Labels mark work that is still proposed. Command-line echo settings are approximations of the pedal.</p>
@@ -269,8 +271,31 @@
  <div class="card mt"><span class="badge idea">Pending arrival</span><h3>Try the SmartRig II</h3><p>Once the SmartRig II arrives, expected January 2 to 7, 2027, its direct headphone monitoring can be checked against the rest of the rig.</p></div>
  </section>
 
- <section id="sources">
- <div class="sechead"><span class="num">09</span><h2>Sources</h2></div>
+ <section id="converter">
+<div class="sechead"><span class="num">09</span><h2>Screen recording to karaoke format</h2><span class="badge idea">Design</span></div>
+<p>The idea is to turn a screen-recorded karaoke video into a compact custom format: an MP3 for the audio, plus a small text layer of lyrics with a timestamp on every word and a header for title, artist, and BPM. No speech recognition is needed, because the karaoke display already shows exactly when each word hits. The video&#39;s own clock supplies the timing.</p>
+<div class="grid2">
+ <div class="card"><span class="badge idea">Step 1</span><h3>Split audio and video</h3><p>Pull the audio straight to MP3 with ffmpeg, and sample the video at a modest rate such as 10 to 15 frames per second, cropped to the lyric area so there are fewer pixels to process.</p></div>
+ <div class="card"><span class="badge idea">Step 2</span><h3>Find frames where the lyrics change</h3><p>Compare each sampled frame with the one before it inside the lyric area. A big change means a new line appeared. A small, steady change that sweeps left to right is the highlight wipe moving across the words.</p></div>
+ <div class="card"><span class="badge idea">Step 3</span><h3>OCR each new line once</h3><p>When a new line shows up, OCR that frame one time to get the words and their positions on screen. Only the changed frames get OCR, which keeps it fast enough for a phone.</p></div>
+ <div class="card"><span class="badge idea">Step 4</span><h3>Time each word from the highlight</h3><p>Between line changes, track where the highlight color is along the line. The moment it reaches the start of each word&#39;s box, stamp that word with the video timestamp. That gives word-level timing without listening to the vocals.</p></div>
+ <div class="card"><span class="badge idea">Step 5</span><h3>Clean up</h3><p>Merge duplicate OCR reads of the same line, fix obvious OCR typos against the whole song, and snap timings to the beat when the BPM is known. BPM can be estimated from the MP3 with a beat tracker.</p></div>
+ <div class="card"><span class="badge idea">Step 6</span><h3>Write the files</h3><p>Save <code>song.mp3</code> next to <code>song.ktx</code>, a plain-text file with a header and one timed line per lyric line. The web app plays the MP3 and highlights words from the text file, so there are no YouTube embeds or commercials.</p></div>
+</div>
+<div class="sub"><h3>Example lyric layer</h3>
+<pre><code>#TITLE: Song Title
+#ARTIST: Artist Name
+#BPM: 92
+#OFFSET: 0
+[00:12.40] &lt;00:12.40&gt;First &lt;00:12.85&gt;line &lt;00:13.30&gt;of &lt;00:13.52&gt;the &lt;00:13.90&gt;song
+[00:15.10] &lt;00:15.10&gt;Next &lt;00:15.62&gt;line &lt;00:16.05&gt;here</code></pre>
+<p class="small muted">This follows the enhanced LRC style, so many existing karaoke players can already read it.</p>
+</div>
+<div class="note"><p>Edge cases to handle: lyric screens that show two lines at once (track each line separately), fades and intro title cards (skip frames with no stable text), and videos with no highlight wipe (fall back to line-level timing from when each line appears). Keep converted tracks for personal use, since the songs are still copyrighted.</p></div>
+</section>
+
+<section id="sources">
+ <div class="sechead"><span class="num">10</span><h2>Sources</h2></div>
  <ol class="sources">
  <li><div><a href="https://media.sweetwater.com/store/media/boss_ve20.pdf">Boss VE-20 manual (PDF)</a><span>Preset 07, ECHO, and its delay, reverb, and dynamics controls.</span></div></li>
  <li><div><a href="https://www.saramonic.com/product/audio-mixer-smartrig-ii">Saramonic SmartRig II</a><span>Manufacturer product page for connections, monitoring, and power.</span></div></li>
