@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Tower Karaoke App | Roadmap</title>
+<meta name="description" content="Roadmap for the High Tower Karaoke App, a low-latency iPhone karaoke and vocal-recording app by Aaron Hightower, a software engineer and Fresno karaoke host.">
+<meta name="author" content="Aaron Hightower">
+<meta name="theme-color" content="#102235">
+<link rel="canonical" href="https://karaoke.ahightower.com/app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High Tower District">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="High Tower Karaoke App | Roadmap">
+<meta property="og:description" content="Roadmap for the High Tower Karaoke App, a low-latency iPhone karaoke and vocal-recording app by Aaron Hightower, a software engineer and Fresno karaoke host.">
+<meta property="og:url" content="https://karaoke.ahightower.com/app/">
+<meta property="og:image" content="https://karaoke.ahightower.com/car-rig/images/og.jpg">
+<meta property="og:image:secure_url" content="https://karaoke.ahightower.com/car-rig/images/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CAR RIG FIELD NOTES, High Tower District build log by Aaron Hightower, beside an illustration of a car interior with a phone, microphones, and headphones at dusk.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://karaoke.ahightower.com/app/">
+<meta name="twitter:title" content="High Tower Karaoke App | Roadmap">
+<meta name="twitter:description" content="Roadmap for the High Tower Karaoke App, a low-latency iPhone karaoke and vocal-recording app by Aaron Hightower, a software engineer and Fresno karaoke host.">
+<meta name="twitter:image" content="https://karaoke.ahightower.com/car-rig/images/og.jpg">
+<meta name="twitter:image:alt" content="CAR RIG FIELD NOTES, High Tower District build log by Aaron Hightower, beside an illustration of a car interior with a phone, microphones, and headphones at dusk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+<nav aria-label="Main navigation">
+ <div class="wrap navinner">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">HT</span>High Tower District</a>
+  <div class="navlinks desktop">
+   <a href="#features">Features</a><a href="#timeline">Timeline</a><a href="#follow">Follow along</a><a href="/hub/">All pages</a>
+  </div>
+  <details class="mobilemenu"><summary>Contents</summary><ol><li><a href="#features"><span>01</span>Planned features</a></li>
+<li><a href="#timeline"><span>02</span>Timeline</a></li>
+<li><a href="#follow"><span>03</span>Follow along</a></li>
+<li><a href="/hub/"><span>04</span>All pages</a></li></ol></details>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap herogrid">
+  <div>
+   <div class="eyebrow">Roadmap / iOS app</div>
+   <h1>High Tower <em>Karaoke App</em></h1>
+   <p class="lede">I'm building a low-latency iPhone karaoke and vocal-recording app. I'm Aaron Hightower, a software engineer and Fresno karaoke host. When I commit to a date, I deliver.</p>
+   <div class="meta"><span>Aaron Hightower</span><span>Fresno, CA</span><span>iOS</span></div>
+  </div>
+  <figure>
+   <img src="/car-rig/images/og.jpg" width="1200" height="630" alt="CAR RIG FIELD NOTES, High Tower District build log by Aaron Hightower, beside an illustration of a car interior with a phone, microphones, and headphones at dusk.">
+   <figcaption>FIG. 00 / High Tower District cover art, reused from the car rig notes.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<div class="wrap facts" aria-label="App at a glance">
+ <div class="fact"><span class="k">Platform</span><strong>iPhone</strong></div>
+ <div class="fact"><span class="k">Audio path</span><strong>Core Audio</strong></div>
+ <div class="fact"><span class="k">Recording</span><strong>Clean vocals</strong></div>
+ <div class="fact"><span class="k">Release</span><strong>App Store</strong></div>
+</div>
+
+<div class="wrap layout">
+ <aside class="toc" aria-label="Table of contents">
+  <div class="label">On this roadmap</div>
+  <ol><li><a href="#features"><span>01</span>Planned features</a></li>
+<li><a href="#timeline"><span>02</span>Timeline</a></li>
+<li><a href="#follow"><span>03</span>Follow along</a></li></ol>
+  <div class="legend">
+   <div><span class="badge idea">Planned</span></div>
+   <p>Every milestone is planned. Dates stay blank until I commit to them.</p>
+  </div>
+ </aside>
+ <main>
+ <section id="features">
+ <div class="sechead"><span class="num">01</span><h2>Planned features</h2><span class="badge idea">Planned</span></div>
+ <p>These are the features I plan to ship in the High Tower Karaoke App. Each one is still ahead of us.</p>
+ <div class="grid2">
+  <div class="card"><span class="badge idea">Planned</span><h3>Low-latency live echo</h3><p>Low-latency live echo built on Core Audio, replacing the Boss VE-20's preset 07 ECHO pedal.</p></div>
+  <div class="card"><span class="badge idea">Planned</span><h3>Clean vocal recording</h3><p>Clean vocal recording that keeps only the singer's voice and removes the backing track, car stereo, and road noise, using two-mic stereo isolation and the known karaoke track as a reference.</p></div>
+  <div class="card"><span class="badge idea">Planned</span><h3>Commercial mute</h3><p>Commercial mute that ducks YouTube ad breaks in the app's own player.</p></div>
+  <div class="card"><span class="badge idea">Private</span><h3>Video to karaoke format</h3><p>Turn a karaoke screen recording into a song you can sing with the app. Details are private for now.</p></div>
+ </div>
+ <div class="card mt"><span class="badge idea">Planned</span><h3>Live monitoring</h3><p>Live monitoring through USB-C headphones or a mixer with no audible delay.</p></div>
+ </section>
+
+ <section id="timeline">
+ <div class="sechead"><span class="num">02</span><h2>Timeline</h2></div>
+ <p>Six milestones, from a working echo demo on iPhone through App Store release.</p>
+ <!-- Edit the data-date attribute on each .milestone row when a date is committed. The visible date slot reads from that attribute. -->
+ <ol class="timeline">
+  <li class="milestone" data-milestone="M1" data-date="to be announced">
+   <div class="milestone-id">M1</div>
+   <div>
+    <h3>Working echo demo on iPhone</h3>
+    <p class="date-slot mono">Date: to be announced</p>
+   </div>
+   <span class="badge idea">Planned</span>
+  </li>
+  <li class="milestone" data-milestone="M2" data-date="to be announced">
+   <div class="milestone-id">M2</div>
+   <div>
+    <h3>Clean vocal recording demo</h3>
+    <p class="date-slot mono">Date: to be announced</p>
+   </div>
+   <span class="badge idea">Planned</span>
+  </li>
+  <li class="milestone" data-milestone="M3" data-date="to be announced">
+   <div class="milestone-id">M3</div>
+   <div>
+    <h3>Commercial mute in the web app</h3>
+    <p class="date-slot mono">Date: to be announced</p>
+   </div>
+   <span class="badge idea">Planned</span>
+  </li>
+  <li class="milestone" data-milestone="M4" data-date="to be announced">
+   <div class="milestone-id">M4</div>
+   <div>
+    <h3>Video to karaoke format private beta</h3>
+    <p class="date-slot mono">Date: to be announced</p>
+   </div>
+   <span class="badge idea">Planned</span>
+  </li>
+  <li class="milestone" data-milestone="M5" data-date="to be announced">
+   <div class="milestone-id">M5</div>
+   <div>
+    <h3>TestFlight beta</h3>
+    <p class="date-slot mono">Date: to be announced</p>
+   </div>
+   <span class="badge idea">Planned</span>
+  </li>
+  <li class="milestone" data-milestone="M6" data-date="to be announced">
+   <div class="milestone-id">M6</div>
+   <div>
+    <h3>App Store release</h3>
+    <p class="date-slot mono">Date: to be announced</p>
+   </div>
+   <span class="badge idea">Planned</span>
+  </li>
+ </ol>
+ <div class="note"><p>Dates will be posted here as Aaron commits to them.</p></div>
+ </section>
+
+ <section id="follow">
+ <div class="sechead"><span class="num">03</span><h2>Follow along</h2></div>
+ <p>The car rig notes and my main site are the places to watch while this app takes shape.</p>
+ <div class="grid2">
+  <div class="card"><span class="badge">Field notes</span><h3>Car Rig Field Notes</h3><p>Build notes for the mobile vocal recording rig that this app is meant to support.</p><p class="mt"><a href="/car-rig/">Car Rig Field Notes</a></p></div>
+  <div class="card"><span class="badge">Site</span><h3>Aaron Hightower</h3><p>The main site for High Tower District work.</p><p class="mt"><a href="https://ahightower.com">ahightower.com</a></p></div>
+ </div>
+ </section>
+
+ <div class="closing">
+ <h2 style="font-size:1.8rem;margin-bottom:12px">Dates come when I commit</h2>
+ <p style="margin:0">This page is the public roadmap for the High Tower Karaoke App. When I commit to a date, I deliver, and that date will be posted on the timeline above.</p>
+ </div>
+ </main>
+</div>
+
+<footer>
+ <div class="wrap foot">
+  <p>High Tower District / Aaron Hightower / December 2026</p>
+  <div class="footlinks"><a href="/hub/">All pages</a><a href="https://ahightower.com">ahightower.com</a><a href="https://karaoke.ahightower.com/kj-services/">KJ services</a></div>
+ </div>
+</footer>
+<div id="status" class="sr" role="status" aria-live="polite"></div>
+<script>
+(function () {
+ document.querySelectorAll(".milestone[data-date]").forEach(function (row) {
+   var slot = row.querySelector(".date-slot");
+   var value = row.getAttribute("data-date");
+   if (slot && value) slot.textContent = "Date: " + value;
+ });
+ var menu = document.querySelector(".mobilemenu");
+ menu.querySelectorAll("a").forEach(function (a) {
+   a.addEventListener("click", function () { menu.removeAttribute("open"); });
+ });
+ if ("IntersectionObserver" in window) {
+   var observer = new IntersectionObserver(function (entries) {
+     entries.forEach(function (entry) {
+       if (entry.isIntersecting) {
+         document.querySelectorAll(".toc a").forEach(function (a) {
+           a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id);
+         });
+       }
+     });
+   }, {rootMargin:"-15% 0px -70% 0px"});
+   document.querySelectorAll("main section").forEach(function (s) { observer.observe(s); });
+ }
+})();
+</script>
+<style>
+:root { --paper:#f4f0e6; --card:#fffdf7; --ink:#172638; --muted:#4b5966; --line:#d8d1c1; --navy:#102235; --blue:#1e3a8a; --orange:#b85c16; --amber:#f1b66e; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:92px; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter,system-ui,-apple-system,sans-serif; font-size:16px; line-height:1.7; }
+h1,h2,h3,p,figure { margin-top:0; }
+h1,h2 { font-family:"Playfair Display",Georgia,serif; line-height:1.1; letter-spacing:-.02em; }
+h3 { font-size:1.08rem; line-height:1.35; font-weight:700; margin-bottom:.5rem; }
+p { margin-bottom:1rem; }
+a { color:var(--blue); text-underline-offset:3px; }
+a:focus-visible,button:focus-visible { outline:3px solid #e99b35; outline-offset:3px; }
+code,pre,.mono { font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace; }
+.wrap { width:100%; max-width:1180px; margin:0 auto; padding:0 24px; }
+nav { position:sticky; top:0; z-index:50; background:rgba(16,34,53,.97); border-bottom:1px solid #304359; color:#fff; backdrop-filter:blur(10px); }
+.navinner { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:66px; }
+.brand { display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; font-weight:700; white-space:nowrap; }
+.mark { display:inline-grid; place-items:center; width:32px; height:32px; border:1px solid var(--amber); color:var(--amber); font:600 12px "IBM Plex Mono",monospace; }
+.navlinks { display:flex; gap:22px; }
+.navlinks a,.navlinks summary { color:#e8e5db; text-decoration:none; font:500 12px "IBM Plex Mono",monospace; }
+.navlinks a:hover { color:var(--amber); }
+.mobilemenu { display:none; }
+.hero { background-color:var(--navy); color:#f5f0e5; background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:32px 32px; padding:56px 0 44px; }
+.herogrid { display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center; }
+.eyebrow { font:500 12px/1.5 "IBM Plex Mono",monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--amber); margin-bottom:22px; }
+h1 { font-size:clamp(3.2rem,7vw,5.8rem); font-weight:800; margin-bottom:22px; line-height:.98; }
+h1 em { display:block; color:var(--amber); font-style:normal; }
+.lede { font-size:1.15rem; color:#d6dee5; max-width:540px; }
+.meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+.meta span { border:1px solid #46596b; padding:5px 10px; font:12px "IBM Plex Mono",monospace; color:#e5e7e8; }
+.hero figure { margin:0; padding:10px 10px 0; background:#f4f0e6; box-shadow:14px 14px 0 #0a1725; transform:rotate(1deg); }
+.hero img,.figure img { display:block; width:100%; height:auto; }
+figcaption { font:11px/1.5 "IBM Plex Mono",monospace; color:#4b5966; padding:9px 2px; }
+.facts { display:grid; grid-template-columns:repeat(4,1fr); border-bottom:1px solid var(--line); background:var(--card); }
+.fact { padding:22px 24px; border-right:1px solid var(--line); }
+.fact:last-child { border-right:0; }
+.fact .k { display:block; font:500 11px/1.4 "IBM Plex Mono",monospace; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.fact strong { display:block; font-size:1.05rem; line-height:1.4; margin-top:5px; }
+.layout { display:grid; grid-template-columns:210px minmax(0,1fr); gap:44px; padding-top:48px; padding-bottom:48px; }
+.toc { position:sticky; top:90px; align-self:start; }
+.toc .label { font:600 11px "IBM Plex Mono",monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; }
+.toc ol { list-style:none; margin:0; padding:0; border-left:1px solid var(--line); }
+.toc a { display:flex; gap:10px; padding:8px 0 8px 14px; color:var(--muted); text-decoration:none; font-size:13px; line-height:1.4; }
+.toc a span { font:11px/1.6 "IBM Plex Mono",monospace; color:var(--orange); }
+.toc a:hover,.toc a.active { color:var(--blue); font-weight:600; }
+.legend { margin-top:26px; padding-top:18px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+.legend div { margin-bottom:10px; }
+main { min-width:0; }
+section { margin-bottom:64px; scroll-margin-top:90px; }
+.sechead { display:flex; align-items:center; flex-wrap:wrap; gap:12px; padding-bottom:14px; border-bottom:1px solid #bfb7a5; margin-bottom:24px; }
+.num { font:600 14px "IBM Plex Mono",monospace; color:var(--orange); }
+h2 { font-size:clamp(1.85rem,4vw,2.6rem); color:var(--navy); margin:0; }
+.badge { display:inline-block; font:600 10px/1.4 "IBM Plex Mono",monospace; letter-spacing:.05em; text-transform:uppercase; padding:4px 8px; border-radius:2px; border:1px solid #b8c7d8; background:#e8eef5; color:#1e3a8a; white-space:nowrap; vertical-align:middle; }
+.badge.idea { background:#fff0d7; border-color:#e4c28e; color:#85430c; }
+.badge.warn { background:#f9e7df; border-color:#e2b8a8; color:#923b25; }
+.badge.done { background:#e5efe5; border-color:#b5cfb8; color:#285b36; }
+.grid2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.card { background:var(--card); border:1px solid var(--line); padding:22px; border-radius:3px; min-width:0; }
+.card p:last-child { margin-bottom:0; }
+.card .badge { margin-bottom:12px; }
+.small { font-size:.92rem; line-height:1.6; }
+.muted { color:var(--muted); }
+.mt { margin-top:16px; }
+.mb { margin-bottom:20px; }
+.note { border-left:3px solid var(--orange); background:#ece5d5; padding:16px 20px; margin:20px 0 0; }
+.note strong { font-weight:700; }
+.note p:last-child { margin:0; }
+ul,ol { padding-left:1.25rem; }
+li { margin-bottom:.45rem; }
+p code,td code,li code { background:#ebe5d8; padding:1px 5px; border-radius:3px; font-size:.85em; overflow-wrap:anywhere; }
+.diagram { background:#173451; color:#f5f0e5; padding:26px; background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px); background-size:20px 20px; border-radius:3px; }
+.diagram .label { font:500 11px "IBM Plex Mono",monospace; letter-spacing:.1em; color:var(--amber); text-transform:uppercase; margin-bottom:24px; }
+.signal { display:grid; grid-template-columns:1fr 34px 1.1fr 34px 1fr; align-items:center; text-align:center; }
+.node { border:1px solid #7890a5; background:#10283e; padding:16px 10px; min-width:0; }
+.node strong { display:block; line-height:1.3; font-size:15px; }
+.node span { display:block; font:11px/1.5 "IBM Plex Mono",monospace; color:#c4d2de; margin-top:6px; }
+.node.hub { border-color:var(--amber); padding-top:30px; padding-bottom:30px; }
+.arrow { color:var(--amber); font:24px "IBM Plex Mono",monospace; text-align:center; }
+.diagramcap { border-top:1px solid #526b80; margin:24px 0 0; padding-top:14px; font:12px/1.6 "IBM Plex Mono",monospace; color:#d4dee6; }
+.measure { font:600 clamp(1.6rem,4vw,2.2rem)/1.2 "IBM Plex Mono",monospace; color:var(--blue); margin-bottom:8px; }
+.tablewrap { overflow-x:auto; border:1px solid var(--line); background:var(--card); }
+table { width:100%; border-collapse:collapse; text-align:left; font-size:14px; line-height:1.55; }
+th { background:#e9e3d5; font:600 11px/1.4 "IBM Plex Mono",monospace; text-transform:uppercase; letter-spacing:.05em; padding:12px 14px; color:#354454; }
+td { padding:13px 14px; border-top:1px solid var(--line); vertical-align:top; }
+td:first-child { font-weight:600; }
+.gear td:nth-child(3) { width:34%; }
+.price { font-family:"IBM Plex Mono",monospace; font-size:1.6rem; color:var(--blue); line-height:1.3; }
+.sub { margin-top:34px; }
+.sub > p { margin-bottom:14px; }
+.codeblock { background:#101d2b; border:1px solid #2b3e51; border-radius:4px; overflow:hidden; margin:14px 0; min-width:0; }
+.codehead { display:flex; align-items:center; justify-content:space-between; gap:12px; background:#1b2d40; padding:6px 8px 6px 16px; color:#cbd5df; font:500 11px/1.4 "IBM Plex Mono",monospace; }
+.copy { flex:none; min-height:38px; min-width:76px; padding:6px 12px; border:1px solid #61748a; border-radius:3px; background:#243b52; color:#fff; font:600 12px "IBM Plex Mono",monospace; cursor:pointer; }
+.copy:hover { background:#31506e; }
+.copy.success { background:#d9efd8; color:#173d24; border-color:#d9efd8; }
+pre { margin:0; padding:18px 16px; white-space:pre-wrap; overflow-wrap:anywhere; word-break:normal; color:#f3ead8; font-size:13px; line-height:1.8; tab-size:2; }
+pre code { font:inherit; }
+.formula { background:var(--card); border:1px dashed #a99e86; padding:16px 20px; font:600 18px "IBM Plex Mono",monospace; color:var(--blue); }
+.sources { padding:0; list-style:none; counter-reset:src; }
+.sources li { counter-increment:src; display:grid; grid-template-columns:36px 1fr; gap:8px; padding:16px 0; border-bottom:1px solid var(--line); margin:0; overflow-wrap:anywhere; }
+.sources li:before { content:"[" counter(src) "]"; font:13px/1.8 "IBM Plex Mono",monospace; color:var(--orange); }
+.sources a { font-weight:600; }
+.sources span { display:block; font-size:12px; color:var(--muted); }
+.closing { background:#e8e0cf; border:1px solid var(--line); padding:28px; margin-bottom:0; }
+footer { background:var(--navy); color:#cbd5df; padding:34px 0; }
+.foot { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+footer p { margin:0; font-size:13px; }
+footer a { color:#f5f0e5; font-size:14px; }
+.footlinks { display:flex; flex-wrap:wrap; gap:22px; }
+.sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.timeline { list-style:none; margin:0; padding:0; }
+.milestone { display:grid; grid-template-columns:52px minmax(0,1fr) auto; gap:16px; align-items:center; background:var(--card); border:1px solid var(--line); padding:18px 20px; margin:0 0 12px; border-radius:3px; }
+.milestone h3 { margin:0 0 4px; }
+.milestone .date-slot { margin:0; font-size:13px; color:var(--muted); }
+.milestone-id { font:600 14px "IBM Plex Mono",monospace; color:var(--orange); }
+@media(max-width:960px) {
+ .layout { grid-template-columns:minmax(0,1fr); }
+ .toc { display:none; }
+ .herogrid { grid-template-columns:1fr; gap:32px; }
+ .hero figure { max-width:680px; width:100%; }
+}
+@media(max-width:720px) {
+ .wrap { padding:0 18px; }
+ .navinner { min-height:60px; }
+ .navlinks.desktop { display:none; }
+ .mobilemenu { display:block; position:relative; }
+ .mobilemenu summary { cursor:pointer; color:#fff; font:500 12px "IBM Plex Mono",monospace; padding:12px 0 12px 12px; list-style:none; }
+ .mobilemenu ol { position:absolute; right:0; top:48px; width:240px; margin:0; padding:8px 0; list-style:none; background:var(--navy); border:1px solid #46596b; }
+ .mobilemenu a { display:flex; gap:12px; padding:10px 18px; color:#fff; text-decoration:none; font-size:14px; }
+ .mobilemenu span { color:var(--amber); font:12px/1.8 "IBM Plex Mono",monospace; }
+ .hero { padding:36px 0 40px; }
+ h1 { font-size:3.5rem; }
+ .lede { font-size:1.05rem; }
+ .hero figure { transform:none; box-shadow:6px 6px 0 #0a1725; }
+ .facts { grid-template-columns:1fr 1fr; }
+ .fact { padding:16px 18px; border-bottom:1px solid var(--line); }
+ .fact:nth-child(2) { border-right:0; }
+ .fact:nth-child(n+3) { border-bottom:0; }
+ .layout { padding-top:36px; }
+ section { margin-bottom:48px; }
+ .grid2,.grid3 { grid-template-columns:1fr; }
+ .card { padding:18px; }
+ .diagram { padding:20px 16px; }
+ .signal { grid-template-columns:1fr; gap:0; }
+ .node.hub { padding:16px; }
+ .arrow { transform:rotate(90deg); line-height:34px; font-size:20px; }
+ .gear thead { display:none; }
+ .gear,.gear tbody,.gear tr,.gear td { display:block; width:100%; }
+ .gear tr { padding:12px 16px; border-bottom:1px solid var(--line); }
+ .gear tr:last-child { border-bottom:0; }
+ .gear td { border:0; padding:2px 0; }
+ .gear td:nth-child(3) { width:100%; color:var(--muted); }
+ .milestone { grid-template-columns:40px minmax(0,1fr); }
+ .milestone .badge { grid-column:2; justify-self:start; }
+ .prewrap { }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print {
+ nav,.toc,.mobilemenu,.copy { display:none !important; }
+ body { background:#fff; }
+ .layout { display:block; padding:20px 0; }
+ .hero { padding:24px 0; }
+ section { break-inside:auto; margin-bottom:30px; }
+ .card,.codeblock,tr,.diagram,.milestone { break-inside:avoid; }
+ .hero figure { box-shadow:none; transform:none; }
+ * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+ a { color:inherit; }
+}
+</style>
+<script>
+(function(){
+ var custom=document.querySelector("body > style");
+ new MutationObserver(function(){
+   if(custom && custom.parentNode && document.head.lastElementChild && custom.parentNode===document.head && document.head.lastElementChild!==custom) document.head.appendChild(custom);
+   if(custom && custom.parentNode===document.body) document.head.appendChild(custom);
+ }).observe(document.head,{childList:true});
+ document.head.appendChild(custom);
+})();
+</script></body>
+</html>
